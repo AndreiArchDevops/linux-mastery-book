@@ -1,0 +1,20 @@
+.md-typeset .grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+}
+
+.md-typeset .metric {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.35rem;
+  padding: 0.9rem;
+}
+
+.md-typeset .metric strong {
+  display: block;
+  font-size: 1.1rem;
+}
+
+.md-typeset code {
+  word-break: break-word;
+}

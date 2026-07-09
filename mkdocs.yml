@@ -1,0 +1,102 @@
+site_name: Linux Mastery Handbook
+site_description: Original bilingual handbook for learning modern Linux in English and Spanish.
+copyright: "Copyright &copy; 2026 Linux Mastery Handbook contributors. Licensed under CC BY-SA 4.0."
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - search.highlight
+    - search.suggest
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  icon:
+    logo: material/linux
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_css:
+  - assets/css/extra.css
+
+nav:
+  - Home:
+      - Start: index.md
+      - English: en/index.md
+      - Español: es/index.md
+  - English:
+      - Overview: en/index.md
+      - 01. Linux Fundamentals: en/chapters/01-linux-fundamentals.md
+      - 02. Filesystems and Storage: en/chapters/02-filesystems-storage.md
+      - 03. Processes and Services: en/chapters/03-processes-services.md
+      - 04. Networking: en/chapters/04-networking.md
+      - 05. Security and Hardening: en/chapters/05-security-hardening.md
+      - 06. Bash Scripting: en/chapters/06-bash-scripting.md
+      - 07. Containers with Docker: en/chapters/07-containers-docker.md
+      - 08. The Linux Kernel: en/chapters/08-linux-kernel.md
+      - 09. Observability and Performance: en/chapters/09-observability-performance.md
+      - 10. Automation and CI: en/chapters/10-automation-ci.md
+      - Labs: en/labs.md
+      - Exercises: en/exercises.md
+      - Best Practices: en/best-practices.md
+  - Español:
+      - Resumen: es/index.md
+      - 01. Fundamentos de Linux: es/chapters/01-fundamentos-linux.md
+      - 02. Sistemas de archivos y almacenamiento: es/chapters/02-sistemas-archivos-almacenamiento.md
+      - 03. Procesos y servicios: es/chapters/03-procesos-servicios.md
+      - 04. Redes: es/chapters/04-redes.md
+      - 05. Seguridad y endurecimiento: es/chapters/05-seguridad-endurecimiento.md
+      - 06. Scripting con Bash: es/chapters/06-scripting-bash.md
+      - 07. Contenedores con Docker: es/chapters/07-contenedores-docker.md
+      - 08. El kernel de Linux: es/chapters/08-kernel-linux.md
+      - 09. Observabilidad y rendimiento: es/chapters/09-observabilidad-rendimiento.md
+      - 10. Automatizacion y CI: es/chapters/10-automatizacion-ci.md
+      - Laboratorios: es/labs.md
+      - Ejercicios: es/ejercicios.md
+      - Buenas practicas: es/buenas-practicas.md
